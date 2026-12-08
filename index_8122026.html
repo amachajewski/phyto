@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+</head>
+<body>
+    <script>
+        window.addEventListener('load', function() {
+            if (window.parent !== window) {
+                var iframe = window.parent.document.querySelector('iframe');
+                if (iframe) {
+                    iframe.style.height = '100dvh';
+                    iframe.style.width = '100dvw';
+                }
+            }
+        });
+    </script>
+    <iframe
+        src="https://cdn.adtron.io/767c0432-3f77-4595-90fc-c1b7e44435a8/bvd_ef05c6bc-00bc-4453-9694-97880902c634.js?version=1796140154433"
+        width="100%"
+        height="100%"
+        allow="microphone"
+        style="position:absolute;left:50%;top:0;height:100%;transform:translate(-50%,0);border:none;min-height:600px;"></iframe>
+</body>
+</html>
